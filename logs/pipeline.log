@@ -1,0 +1,12 @@
+2026-12-14 13:45:32,645 | INFO     | ========================================
+2026-12-14 13:45:32,645 | INFO     | FraudGuard End-to-End Pipeline Started
+2026-12-14 13:45:32,646 | INFO     | ========================================
+2026-12-14 13:45:32,646 | INFO     | START  | Step 1: Generate Synthetic Transactions (Parquet)
+2026-12-14 13:45:32,910 | INFO     | DONE   | Step 1: Generate Synthetic Transactions (Parquet) (0.26s)
+2026-12-14 13:45:32,911 | INFO     | START  | Step 2: DuckDB Medallion Transform & Data Quality
+2026-12-14 13:45:33,168 | INFO     | DONE   | Step 2: DuckDB Medallion Transform & Data Quality (0.26s)
+2026-12-14 13:45:33,169 | INFO     | START  | Step 3: ML Anomaly Detection & Fraud Scoring
+2026-12-14 13:45:34,820 | INFO     | DONE   | Step 3: ML Anomaly Detection & Fraud Scoring (1.65s)
+2026-12-14 13:45:34,820 | INFO     | ========================================
+2026-12-14 13:45:34,821 | INFO     | Pipeline selesai dengan sukses dalam 2.18s
+2026-12-14 13:45:34,821 | INFO     | ========================================
